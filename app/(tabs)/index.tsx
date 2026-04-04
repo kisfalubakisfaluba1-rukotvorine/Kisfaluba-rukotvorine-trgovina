@@ -268,14 +268,14 @@ const [currentHeroIdx, setCurrentHeroIdx] = useState(0);
   const [complaintMsg, setComplaintMsg] = useState('');
 
   const LEGAL = useMemo(() => ({
-    TRGOVAC: `PODACI O TRGOVCU\n\nNaziv: KIŠFALUBA j.d.o.o.\nSjedište: Zagorska ulica 40, 31300 Branjina, Hrvatska\nOIB: 82125639708\nMBS: 030294101\nDatum osnivanja: 02.08.2024.\nDirektor i vlasnik: Miroslav Predojević\nKontakt telefon: +385 91 785 5577\nKontakt email: info@kisfaluba.hr\n\nNapomena: Ovi podaci služe za identifikaciju trgovca i kontakt s korisnicima.`,
-    UVJETI: `OPĆI UVJETI PRODAJE (SAŽETAK)\n\n1) Predmet: Aplikacija omogućuje pregled proizvoda i naručivanje.\n2) Cijene: Sve cijene su u EUR. Prije potvrde kupnje prikazuje se ukupna cijena.\n3) Opisi i fotografije: moguća su manja odstupanja.\n4) Dostupnost: kupnja ovisi o zalihi.\n5) Materijalni nedostaci: Trgovac odgovara za materijalne nedostatke stvari sukladno Zakonu o obveznim odnosima.\n6) Kontakt: info@kisfaluba.hr / +385 91 785 5577`,
+    TRGOVAC: `PODACI O TRGOVCU\n\nNaziv: KIŠFALUBA j.d.o.o.\nSjedište: Zagorska ulica 40, 31300 Branjina, Hrvatska\nOIB: 82125639708\nMBS: 030294101\nDatum osnivanja: 02.08.2024.\nDirektor i vlasnik: Miroslav Predojević\nKontakt telefon: +385 91 785 5577\nKontakt email: kisfaluba.rukotvorine@gmail.com\n\nNapomena: Ovi podaci služe za identifikaciju trgovca i kontakt s korisnicima.`,
+    UVJETI: `OPĆI UVJETI PRODAJE (SAŽETAK)\n\n1) Predmet: Aplikacija omogućuje pregled proizvoda i naručivanje.\n2) Cijene: Sve cijene su u EUR. Prije potvrde kupnje prikazuje se ukupna cijena.\n3) Opisi i fotografije: moguća su manja odstupanja.\n4) Dostupnost: kupnja ovisi o zalihi.\n5) Materijalni nedostaci: Trgovac odgovara za materijalne nedostatke stvari sukladno Zakonu o obveznim odnosima.\n6) Kontakt: kisfaluba.rukotvorine@gmail.com / +385 91 785 5577`,
     PLACANJE: `NAČINI PLAĆANJA I SIGURNOST\n\n- Kartično plaćanje: Stripe (kartice).\n- Sigurnost: broj kartice se NE sprema u aplikaciji.\n- Kupnja je valjana nakon potvrde uplate.`,
     DOSTAVA: `DOSTAVA, ROKOVI I TROŠAK\n\nDostava se odabire u checkoutu.\nPrimjeri metoda i cijena:\n- Osobno preuzimanje: 0 EUR\n- Hrvatska pošta: 4.50 EUR\n- GLS: 5.50 EUR\n- DPD: 6.00 EUR\n\nRokovi ovise o dostavnoj službi i dostupnosti robe.`,
-    PRIVATNOST: `POLITIKA PRIVATNOSTI (GDPR - SAŽETAK)\n\nVoditelj obrade: KIŠFALUBA j.d.o.o.\nKontakt: info@kisfaluba.hr\n\nPrava: pristup, ispravak, brisanje, prigovor. Zahtjeve šaljete emailom.`,
-    POVRAT: `POVRAT I JEDNOSTRANI RASKID (14 DANA)\n\n1. PRAVO NA POVRAT\nKupac ima pravo vratiti robu u roku od 14 dana od preuzimanja.\n2. TROŠAK POVRATA - VAŽNO!\nPrema članku 77. Zakona o zaštiti potrošača, IZRAVNE TROŠKOVE POVRATA ROBE SNOSI KUPAC.\n3. KAKO VRATITI ROBU?\nJavite nam se na email: info@kisfaluba.hr\n4. NE PRIMAMO pakete s otkupninom.\n5. POVRAT NOVCA vršimo na vaš IBAN.`,
-    OBRAZAC_RASKID: `STANDARDNI OBRAZAC ZA JEDNOSTRANI RASKID UGOVORA\n\nPrimatelj: KIŠFALUBA j.d.o.o., Zagorska ulica 40, 31300 Branjina\nE-mail: info@kisfaluba.hr\n\nJa, ________ izjavljujem da jednostrano raskidam Ugovor o kupnji robe: ________\nNaručeno dana: ________\nZaprimljeno dana: ________\nIme i adresa potrošača: ________\nPotpis: ________`,
-    PRIGOVOR: `REKLAMACIJE / PISANI PRIGOVOR\n\nE-mail: info@kisfaluba.hr\nAdresa: KIŠFALUBA j.d.o.o., Zagorska ulica 40, 31300 Branjina\n\nMolimo navedite ime, opis problema i broj narudžbe. Odgovaramo u roku 15 dana.`,
+    PRIVATNOST: `POLITIKA PRIVATNOSTI (GDPR - SAŽETAK)\n\nVoditelj obrade: KIŠFALUBA j.d.o.o.\nKontakt: kisfaluba.rukotvorine@gmail.com\n\nPrava: pristup, ispravak, brisanje, prigovor. Zahtjeve šaljete emailom.`,
+    POVRAT: `POVRAT I JEDNOSTRANI RASKID (14 DANA)\n\n1. PRAVO NA POVRAT\nKupac ima pravo vratiti robu u roku od 14 dana od preuzimanja.\n2. TROŠAK POVRATA - VAŽNO!\nPrema članku 77. Zakona o zaštiti potrošača, IZRAVNE TROŠKOVE POVRATA ROBE SNOSI KUPAC.\n3. KAKO VRATITI ROBU?\nJavite nam se na email: kisfaluba.rukotvorine@gmail.com\n4. NE PRIMAMO pakete s otkupninom.\n5. POVRAT NOVCA vršimo na vaš IBAN.`,
+    OBRAZAC_RASKID: `STANDARDNI OBRAZAC ZA JEDNOSTRANI RASKID UGOVORA\n\nPrimatelj: KIŠFALUBA j.d.o.o., Zagorska ulica 40, 31300 Branjina\nE-mail: kisfaluba.rukotvorine@gmail.com\n\nJa, ________ izjavljujem da jednostrano raskidam Ugovor o kupnji robe: ________\nNaručeno dana: ________\nZaprimljeno dana: ________\nIme i adresa potrošača: ________\nPotpis: ________`,
+    PRIGOVOR: `REKLAMACIJE / PISANI PRIGOVOR\n\nE-mail: kisfaluba.rukotvorine@gmail.com\nAdresa: KIŠFALUBA j.d.o.o., Zagorska ulica 40, 31300 Branjina\n\nMolimo navedite ime, opis problema i broj narudžbe. Odgovaramo u roku 15 dana.`,
     SPOROVI: `RJEŠAVANJE SPOROVA / ADR\n\nPrvo pokušavamo riješiti stvar dogovorom. Potrošač može koristiti tijela za alternativno rješavanje sporova ili EU portal "Consumer Redress in the EU".`
   }), []);
 
@@ -685,7 +685,7 @@ const validateStep1 = () => {
       </View>
       <View style={styles.header}>
         <View>
-          <Text style={styles.logo}>KISFALUBA MODA</Text>
+          <Text style={styles.logo}>KISFALUBA RUKOTVORINE</Text>
         </View>
         <View style={{ flexDirection: 'row', alignItems: 'center', gap: 14 }}>
           <TouchableOpacity onPress={() => setIsWishlistVisible(true)}>
@@ -1225,7 +1225,7 @@ onPress={() => {
             {legalTab === 'PRIGOVOR' || legalTab === 'POVRAT' || legalTab === 'PRIVATNOST' || legalTab === 'OBRAZAC_RASKID' ? (
               <View style={{ marginTop: 14, marginBottom: 30 }}>
                 <TouchableOpacity style={[styles.mainBtn, { backgroundColor: '#111' }]} onPress={() => {
-                  const mail = 'info@kisfaluba.hr';
+                  const mail = 'kisfaluba.rukotvorine@gmail.com';
                   let subject = ''; let body = '';
                   if (legalTab === 'PRIGOVOR') { subject = 'Prigovor / reklamacija'; body = 'Poštovani,\n\nPodnosim pisani prigovor.\n\nIme i prezime: \nKontakt: \nBroj narudžbe: \n\nOpis prigovora:\n\nLijep pozdrav,\n'; }
                   else if (legalTab === 'OBRAZAC_RASKID' || legalTab === 'POVRAT') { subject = 'Jednostrani raskid ugovora (14 dana)'; body = 'Poštovani,\n\nOvim putem izjavljujem da jednostrano raskidam ugovor.\n\nIme i prezime: \nAdresa: \nTelefon/email: \nBroj narudžbe: \n\nLijep pozdrav,\n'; }
