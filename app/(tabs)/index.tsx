@@ -38,7 +38,7 @@ const { width } = Dimensions.get('window');
 const getColumns = () => (width > 768 ? 4 : 2);
 const cardWidth = (width - (getColumns() + 1) * 20) / getColumns();
 
-const BACKEND_URL = 'https://modaluxe-backend.onrender.com';
+const BACKEND_URL = 'https://kisfaluba-rukotvorine-backend.onrender.com';
 
 const SUCCESS_PATH = 'payment-success';
 const CANCEL_PATH = 'payment-cancel';
